@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Establece el set de caracteres a UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Configuración inicial para la responsividad -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titulo de la pagina -->
+    <title>Google Clone</title>
+    <!-- Iconos de google -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Importar la hoja de estilos -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class = "flex flex-col min-h-screen items-center justify-center bg-white-500">
+
+    <header class = "absolute top-4 right-4 space-x-4 text-sm text-gray-950">
+        <a href = "#" class = "hover:underline">Gmail</a>
+        <a href = "#" class = "hover:underline">Imágenes</a>
+    </header>
+
+    <main class = "flex flex-col items-center">
+        <img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/2560px-Google_2015_logo.svg.png" alt = "Google" class = "mb-4 w-90 h-32">
+        
+        <div class = "flex items-center w-full max-w-lg border rounded-full px-4 py-2 bg-white">
+            <input type = "text" placeholder = "Buscar en Google" class = "flex-1 outline-none">
+        </div>
+
+        <div class = "flex gap-4 mt-6">
+
+            <button class = "bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 transition">
+                Buscar con Google
+            </button>
+            <button class = "bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 transition">
+                Me siento con suerte
+            </button>
+
+        </div>
+
+        <div id="historial" class="mt-6 text-gray-700 text-sm space-y-1"></div>
+
+    </main>
+    <script src="scripts2.js"></script>
+
+</body>
+</html> 
